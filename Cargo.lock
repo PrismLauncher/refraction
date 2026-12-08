@@ -1514,9 +1514,9 @@ dependencies = [
 
 [[package]]
 name = "octocrab"
-version = "0.55.0"
+version = "0.55.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5c7e33bdfd475615763b6bc5d90b84612986c15586012bcbcc7465495e6721e0"
+checksum = "27c21aeeee1348d82b95b0a89e33790bc7012e1a056ba8d53a9d4f23637cfdc8"
 dependencies = [
  "arc-swap",
  "base64 0.22.1",
