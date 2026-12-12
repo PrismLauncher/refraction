@@ -1012,7 +1012,7 @@ dependencies = [
  "hyper",
  "hyper-util",
  "log",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "tokio",
  "tokio-rustls 0.26.6",
@@ -1541,7 +1541,7 @@ dependencies = [
  "percent-encoding",
  "pin-project",
  "reqwest 0.13.5",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "secrecy 0.10.3",
  "serde",
  "serde_json",
@@ -1748,7 +1748,7 @@ dependencies = [
  "quinn-proto",
  "quinn-udp",
  "rustc-hash",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "socket2",
  "thiserror 2.0.21",
  "tokio",
@@ -1770,7 +1770,7 @@ dependencies = [
  "rand_pcg",
  "ring",
  "rustc-hash",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "slab",
  "thiserror 2.0.21",
@@ -1880,7 +1880,7 @@ dependencies = [
  "num-bigint 0.5.1",
  "percent-encoding",
  "pin-project-lite",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "ryu",
  "sha1_smol",
@@ -1917,7 +1917,7 @@ dependencies = [
  "redis",
  "regex",
  "reqwest 0.13.5",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "serde",
  "serde_json",
  "tokio",
@@ -1974,7 +1974,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "serde",
  "serde_json",
@@ -2014,7 +2014,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "rustls-platform-verifier",
  "serde",
@@ -2095,9 +2095,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.48"
+version = "0.23.49"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
+checksum = "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f"
 dependencies = [
  "aws-lc-rs",
  "log",
@@ -2142,7 +2142,7 @@ dependencies = [
  "jni",
  "log",
  "once_cell",
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-platform-verifier-android",
  "rustls-webpki 0.103.17",
@@ -2772,7 +2772,7 @@ version = "0.26.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c9cc2678c2cdd569ef8215e2afd7954ada2ae20b4fdd2c5fe6139a3b02d105db"
 dependencies = [
- "rustls 0.23.48",
+ "rustls 0.23.49",
  "tokio",
 ]
 
